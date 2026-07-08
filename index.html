@@ -33,14 +33,36 @@
 </head>
 <body>
   <main>
-    <!-- Build the payment success screen here -->
-    <!-- Required elements:
-      1. Animated green checkmark (CSS only)
-      2. Payment amount — ₹1,500
-      3. Recipient — Rahul Mehta / rahul.mehta@oksbi
-      4. Transaction ID — TXN2025060412345678
-      5. Done button (PhonePe purple #5f259f)
-    -->
+
+    <section aria-label="Payment status">
+      <svg role="img" aria-label="Payment successful checkmark"
+           viewBox="0 0 52 52" width="52" height="52"
+           xmlns="http://www.w3.org/2000/svg">
+        <circle cx="26" cy="26" r="24"
+                fill="none" stroke="#00b060" stroke-width="3"
+                stroke-dasharray="150.796" stroke-dashoffset="150.796" />
+        <polyline points="14,26 22,34 38,18"
+                  fill="none" stroke="#00b060" stroke-width="3"
+                  stroke-linecap="round" stroke-linejoin="round"
+                  stroke-dasharray="33" stroke-dashoffset="33" />
+      </svg>
+      <h1>Payment Successful</h1>
+    </section>
+
+    <section aria-label="Payment details">
+      <p><span>Amount</span><span>₹1,500</span></p>
+      <p><span>Paid to</span><span>Rahul Mehta</span></p>
+      <p><span>UPI ID</span><span>rahul.mehta@oksbi</span></p>
+    </section>
+
+    <section aria-label="Transaction details">
+      <p><span>Transaction ID</span><span>TXN2025060412345678</span></p>
+    </section>
+
+    <section aria-label="Actions">
+      <button type="button">Done</button>
+    </section>
+
   </main>
 </body>
 </html>
